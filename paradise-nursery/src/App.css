@@ -1,0 +1,64 @@
+
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: #2e7d32;
+  color: white;
+}
+
+.navbar a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+}
+
+.landing {
+  background-image: url("https://images.unsplash.com/photo-1501004318641-b39e6451bec6");
+  height: 90vh;
+  background-size: cover;
+  text-align: center;
+  color: rgb(209, 71, 24);
+  padding-top: 200px;
+}
+
+button {
+  padding: 10px 20px;
+  background: green;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.product {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin: 10px 0;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.product img {
+  width: 80px;
+  height: 80px;
+}
+
+.product-details {
+  text-align: left;
+}
+.product-details h3 {
+  margin: 0;
+}
+.product-details p {
+  color: #555;
+}
+.product-details .price {
+  font-weight: bold;
+  margin-top: 10px;
+} 
